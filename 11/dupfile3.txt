@@ -1,0 +1,2 @@
+Data from fd1
+Data from fd2

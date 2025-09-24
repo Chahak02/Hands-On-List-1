@@ -1,0 +1,2 @@
+Hello I am a file opening with O_RDWR mode
+ThankYou!!
